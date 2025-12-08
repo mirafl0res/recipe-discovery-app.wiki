@@ -1,2 +1,2 @@
-[[MVP|MVP]]
-[Roadmap](Roadmap)
+* [[MVP|MVP]]
+* [Roadmap](Sprints)
