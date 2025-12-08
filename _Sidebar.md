@@ -1,3 +1,3 @@
-* [[MVP|MVP]]
-* [[Sprints|Sprints]]
+* [[MVP]]
+* [[Sprints]]
 * [[Sprints]]
