@@ -1,3 +1,2 @@
 * [[MVP]]
-* [[Sprints]]
-* [[Sprints]]
+* [[Roadmap]]
