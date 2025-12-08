@@ -1,4 +1,4 @@
-> En recept-app för att hitta recept baserat på vilka ingredienser man har hemma, med möjlighet att spara favoritrecept och sökfilter.
+**En recept-app för att hitta recept baserat på vilka ingredienser man har hemma, med möjlighet att spara favoritrecept och sökfilter.**
 
 - [ ] Sökfält med multipla sökord samt olika filter.
 - [ ] Överskådlig vy av sökresultat i "card"-format.
