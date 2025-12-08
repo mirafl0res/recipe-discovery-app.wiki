@@ -1,2 +1,2 @@
-* [[MVP|Minimum Viable Product]]
+* [[Minimum Viable Product]]
 * [[Roadmap]]
