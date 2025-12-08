@@ -1,1 +1,3 @@
-Welcome to the examination-kurs2 wiki!
+* [[Minimum Viable Product]]
+* [[Roadmap]]
+* [[Arbetsfördelning]]
