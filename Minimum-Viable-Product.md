@@ -26,6 +26,7 @@
   - [ ]  TODO: möjlighet att byta vy: receptlista eller receptkort Jennifer
 - [ ] sparade sökfilter
 - [ ] Timer 
+- [ ] Home Page Jennifer 
 - [ ] inställningar
 
 
