@@ -25,7 +25,7 @@
 - [ ] Möjlighet att skapa användarprofil
 - [x] visa sparade recept
   - [ ]  TODO: möjlighet att byta vy: receptlista eller receptkort Jennifer
-- [ ] sparade sökfilter
+- [ ] sparade sökfilter - (work in progress)
 - [ ] Timer 
 - [ ] Home Page Jennifer 
 - [ ] inställningar
