@@ -13,17 +13,17 @@
 - [x] Sökfält med multipla sökord samt olika filter.
   - [ ] TODO: få recept baserat på ingredienser ("What's In My Fridge?")
 - [x] Överskådlig vy av sökresultat i "card"-format.
-  - [ ] TODO: Mer info på korten (tillagningstid , typ, antal portioner, allergener)
+  - [ ] TODO: Mer info på korten (tillagningstid , typ, antal portioner, allergener) Jennifer
 
 - [x] Funktion för att spara favoritrecept (tillgängligt på flera ställen)
 - [ ] Välja ett recept och få upp i helskärmsläge.
-  - [ ] TODO: ev. mer info om varje recept – kolla möjligheterna på spoonacular 
+  - [ ] TODO: ev. mer info om varje recept – kolla möjligheterna på spoonacular  Jennifer
 - [x] Lätt att läsa recept och kunna bocka av steg-för-steg.
-  - [ ] TODO: Kontrollera att det fungerar med olika recept
+  - [x] TODO: Kontrollera att det fungerar med olika recept
 
 - [ ] Möjlighet att skapa användarprofil
 - [x] visa sparade recept
-  - [ ]  TODO: möjlighet att byta vy: receptlista eller receptkort
+  - [ ]  TODO: möjlighet att byta vy: receptlista eller receptkort Jennifer
 - [ ] sparade sökfilter
 - [ ] inställningar
 
