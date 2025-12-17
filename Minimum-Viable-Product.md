@@ -7,6 +7,7 @@
 |                        | Spara recept & sökningar |           |
 |                        |                          |           |
 
+
 ## MVP
 > En recept-app för att hitta recept baserat på vilka ingredienser man har hemma, med möjlighet att spara favoritrecept och sökfilter.
 
@@ -32,3 +33,6 @@
 
 
 - [ ] Skapa egna hooks (räknas Zustand store?)
+
+
+![20251203_151441](https://github.com/user-attachments/assets/61964703-9d3c-4b74-afd5-70656a54ca02)
