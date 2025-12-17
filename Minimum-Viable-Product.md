@@ -11,34 +11,35 @@
 ## MVP
 > En recept-app för att hitta recept baserat på vilka ingredienser man har hemma, med möjlighet att spara favoritrecept och sökfilter.
 
+- [ ] sparade sökfilter - (work in progress)
+- [ ] Timer 
+- [ ] Skapa egna hooks (räknas Zustand store?)
+- [ ] Lägg till missed ingredients på recipecard(kort text) och i recipedetailpage (detaljerad text)
+- [ ] inställningar
+- [ ] Skapa "Gå tillbaka”-knapp
+
 - [x] Sökfält med multipla sökord samt olika filter.
   - [x] få recept baserat på ingredienser ("What's In My Fridge?”) – Philip
   - [ ] Göm/visa AdvancedFilters - Philip
+
+
 - [x] Överskådlig vy av sökresultat i "card"-format. [JENNIFER]
   - [x] Mer info på korten:
       - [x] tillagningstid
       - [x] antal portioner
       - [x] ~allergener~
       - [x] ~typ~
-
 - [x] Funktion för att spara favoritrecept (tillgängligt på flera ställen)
 - [x] Välja ett recept och få upp i helskärmsläge.
   - [x] ev. mer info om varje recept – kolla möjligheterna på spoonacular  Jennifer
 - [x] Lätt att läsa recept och kunna bocka av steg-för-steg.
   - [x] Kontrollera att det fungerar med olika recept
-
-- [ ] Möjlighet att skapa användarprofil
 - [x] visa sparade recept
   - [x] möjlighet att byta vy: receptlista eller receptkort Jennifer
-- [ ] sparade sökfilter - (work in progress)
-- [ ] Timer 
 - [x] Home Page Jennifer 
-- [ ] Lägg till missed ingredients på recipecard(kort text) och i recipedetailpage (detaljerad text)
-- [ ] inställningar
-- [ ] Skapa "Gå tillbaka”-knapp
 
 
-- [ ] Skapa egna hooks (räknas Zustand store?)
+
 
 
 ![20251203_151441](https://github.com/user-attachments/assets/61964703-9d3c-4b74-afd5-70656a54ca02)
