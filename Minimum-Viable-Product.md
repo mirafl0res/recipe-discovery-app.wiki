@@ -11,6 +11,13 @@
 ## MVP
 > En recept-app för att hitta recept baserat på vilka ingredienser man har hemma, med möjlighet att spara favoritrecept och sökfilter.
 
+
+### Diverse
+- [ ] Skapa egna hooks (räknas Zustand store?)
+- [ ] Visa felmeddelande från Spoonacular (inte bara vårt egenkomponerade) vid API-fel / daglig gräns har nåtts
+
+---
+
 ### Sidebar
 - [ ] inställningar
    - [ ] sparade sökfilter - (work in progress)
@@ -33,11 +40,6 @@
 ### Navigering
 - [ ] Skapa "Gå tillbaka”-knapp
 
-
----
-
-### Övrigt
-- [ ] Skapa egna hooks (räknas Zustand store?)
 
 ---
 ---
