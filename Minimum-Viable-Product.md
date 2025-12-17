@@ -1,4 +1,4 @@
-![alt](url)------- WORK IN PROGRESS -------
+------- WORK IN PROGRESS -------
 
 | 12 december            | 19 december              | 7 januari |
 |------------------------|--------------------------|-----------|
