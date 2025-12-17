@@ -15,20 +15,21 @@
   - [ ] TODO: få recept baserat på ingredienser ("What's In My Fridge?”) – Philip
   - [ ] Göm/visa AdvancedFilters - Philip
 - [x] Överskådlig vy av sökresultat i "card"-format.
-  - [ ] TODO: Mer info på korten (tillagningstid , typ, antal portioner, allergener) Jennifer
+  - [x] TODO: Mer info på korten (tillagningstid , typ, antal portioner, allergener) Jennifer
 
 - [x] Funktion för att spara favoritrecept (tillgängligt på flera ställen)
 - [x] Välja ett recept och få upp i helskärmsläge.
-  - [ ] TODO: ev. mer info om varje recept – kolla möjligheterna på spoonacular  Jennifer
+  - [x] TODO: ev. mer info om varje recept – kolla möjligheterna på spoonacular  Jennifer
 - [x] Lätt att läsa recept och kunna bocka av steg-för-steg.
   - [x] TODO: Kontrollera att det fungerar med olika recept
 
 - [ ] Möjlighet att skapa användarprofil
 - [x] visa sparade recept
-  - [ ]  TODO: möjlighet att byta vy: receptlista eller receptkort Jennifer
+  - [x]  TODO: möjlighet att byta vy: receptlista eller receptkort Jennifer
 - [ ] sparade sökfilter - (work in progress)
 - [ ] Timer 
 - [x] Home Page Jennifer 
+- [ ] Lägg till missed ingredients på recipecard(kort text) och i recipedetailpage (detaljerad text)
 - [ ] inställningar
 
 
