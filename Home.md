@@ -1,3 +1,3 @@
-![alt](url)* [[Minimum Viable Product]]
+* [[Minimum Viable Product]]
 * [[Roadmap]]
 * [[Arbetsfördelning]]
