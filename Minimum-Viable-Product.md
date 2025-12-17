@@ -16,20 +16,31 @@
    - [ ] sparade sökfilter - (work in progress)
 - [ ] Timer 
 
+---
+
 ### RecipeCard / RecipeDetailPage
 - [ ] Lägg till missed ingredients på recipecard(kort text) och i recipedetailpage (detaljerad text)
+
+---
 
 ### SearchBar
 - [x] Sökfält med multipla sökord samt olika filter.
   - [x] få recept baserat på ingredienser ("What's In My Fridge?”) – Philip
   - [ ] Göm/visa AdvancedFilters - Philip
 
+---
+
 ### Navigering
 - [ ] Skapa "Gå tillbaka”-knapp
 
 
+---
+
 ### Övrigt
 - [ ] Skapa egna hooks (räknas Zustand store?)
+
+---
+---
 
 ### Klart
 - [x] Överskådlig vy av sökresultat i "card"-format. [JENNIFER]
