@@ -12,10 +12,14 @@
 > En recept-app för att hitta recept baserat på vilka ingredienser man har hemma, med möjlighet att spara favoritrecept och sökfilter.
 
 - [x] Sökfält med multipla sökord samt olika filter.
-  - [ ] TODO: få recept baserat på ingredienser ("What's In My Fridge?”) – Philip
+  - [x] få recept baserat på ingredienser ("What's In My Fridge?”) – Philip
   - [ ] Göm/visa AdvancedFilters - Philip
-- [x] Överskådlig vy av sökresultat i "card"-format.
-  - [x] TODO: Mer info på korten (tillagningstid , typ, antal portioner, allergener) Jennifer
+- [x] Överskådlig vy av sökresultat i "card"-format. [JENNIFER]
+  - [x] Mer info på korten:
+      - [x] tillagningstid
+      - [x] antal portioner
+      - [x] ~allergener~
+      - [x] ~typ~
 
 - [x] Funktion för att spara favoritrecept (tillgängligt på flera ställen)
 - [x] Välja ett recept och få upp i helskärmsläge.
