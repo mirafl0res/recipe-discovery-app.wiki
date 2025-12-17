@@ -23,18 +23,19 @@
 
 - [x] Funktion för att spara favoritrecept (tillgängligt på flera ställen)
 - [x] Välja ett recept och få upp i helskärmsläge.
-  - [x] TODO: ev. mer info om varje recept – kolla möjligheterna på spoonacular  Jennifer
+  - [x] ev. mer info om varje recept – kolla möjligheterna på spoonacular  Jennifer
 - [x] Lätt att läsa recept och kunna bocka av steg-för-steg.
-  - [x] TODO: Kontrollera att det fungerar med olika recept
+  - [x] Kontrollera att det fungerar med olika recept
 
 - [ ] Möjlighet att skapa användarprofil
 - [x] visa sparade recept
-  - [x]  TODO: möjlighet att byta vy: receptlista eller receptkort Jennifer
+  - [x] möjlighet att byta vy: receptlista eller receptkort Jennifer
 - [ ] sparade sökfilter - (work in progress)
 - [ ] Timer 
 - [x] Home Page Jennifer 
 - [ ] Lägg till missed ingredients på recipecard(kort text) och i recipedetailpage (detaljerad text)
 - [ ] inställningar
+- [ ] Skapa "Gå tillbaka”-knapp
 
 
 - [ ] Skapa egna hooks (räknas Zustand store?)
