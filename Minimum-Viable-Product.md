@@ -15,6 +15,7 @@
 ### Diverse
 - [ ] Skapa egna hooks (räknas Zustand store?)
 - [ ] Visa felmeddelande från Spoonacular (inte bara vårt egenkomponerade) vid API-fel / daglig gräns har nåtts
+- [ ] Ev namnbyte på komponent slideOutMenu.tsx och page RecipeDetailsPage.tsx
 
 ---
 
@@ -25,9 +26,9 @@
 
 ---
 
-### RecipeCard / RecipeDetailPage
-- [ ] Lägg till missed ingredients på recipecard(kort text) och i recipedetailpage (detaljerad text)
-
+### Styling
+- [ ] Sätt upp struktur för styling genom appen
+- [ ] Lägg in CSS för hela appen
 ---
 
 ### SearchBar
@@ -38,9 +39,6 @@
 ---
 
 ### Navigering
-- [ ] Skapa "Gå tillbaka”-knapp
-
-
 ---
 ---
 
@@ -58,7 +56,11 @@
   - [x] Kontrollera att det fungerar med olika recept
 - [x] visa sparade recept
   - [x] möjlighet att byta vy: receptlista eller receptkort Jennifer
-- [x] Home Page Jennifer 
+- [x] Home Page Jennifer
+- [x] Lägg till missed ingredients på recipecard(kort text) och i recipedetailpage (detaljerad text)
+- [x] Skapa "Gå tillbaka”-knapp
+
+
 
 
 
