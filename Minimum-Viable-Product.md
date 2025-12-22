@@ -15,7 +15,7 @@
 ### Diverse
 - [ ] Skapa egna hooks (räknas Zustand store?)
 - [ ] Visa felmeddelande från Spoonacular (inte bara vårt egenkomponerade) vid API-fel / daglig gräns har nåtts
-- [ ] Ev namnbyte på komponent slideOutMenu.tsx och page RecipeDetailsPage.tsx
+- [ ] Loadingbar istället för "Loading text"
 
 ---
 
@@ -27,8 +27,8 @@
 ---
 
 ### Styling
-- [ ] Sätt upp struktur för styling genom appen
-- [ ] Lägg in CSS för hela appen
+- [x] Sätt upp struktur för styling genom appen
+- [x] Lägg in CSS för hela appen
 ---
 
 ### SearchBar
@@ -59,6 +59,7 @@
 - [x] Home Page Jennifer
 - [x] Lägg till missed ingredients på recipecard(kort text) och i recipedetailpage (detaljerad text)
 - [x] Skapa "Gå tillbaka”-knapp
+- [x] Ev namnbyte på komponent slideOutMenu.tsx och page RecipeDetailsPage.tsx
 
 
 
