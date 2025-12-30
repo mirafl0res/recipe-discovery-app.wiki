@@ -16,6 +16,8 @@
 - [ ] Skapa egna hooks (räknas Zustand store?)
 - [ ] Visa felmeddelande från Spoonacular (inte bara vårt egenkomponerade) vid API-fel / daglig gräns har nåtts
 - [ ] Loadingbar istället för "Loading text"
+- [ ] Sista styling och säkerställ responsivitet (mobile first)
+- [ ] Tydlig mapp och komponentstruktur
 
 ---
 
@@ -34,7 +36,7 @@
 ### SearchBar
 - [x] Sökfält med multipla sökord samt olika filter.
   - [x] få recept baserat på ingredienser ("What's In My Fridge?”) – Philip
-  - [ ] Göm/visa AdvancedFilters - Philip
+  - [x] Göm/visa AdvancedFilters - Philip
 
 ---
 
