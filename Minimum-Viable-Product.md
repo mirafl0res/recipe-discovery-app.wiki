@@ -18,6 +18,7 @@
 - [ ] Loadingbar istället för "Loading text"
 - [ ] Sista styling och säkerställ responsivitet (mobile first)
 - [ ] Tydlig mapp och komponentstruktur
+- [ ] Är IconInfo en hook?
 
 ---
 
