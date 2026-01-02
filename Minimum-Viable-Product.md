@@ -13,7 +13,7 @@
 
 
 ### Diverse
-- [ ] Skapa egna hooks (räknas Zustand store?)
+- [x] Skapa egna hooks (räknas Zustand store?)
 - [ ] Visa felmeddelande från Spoonacular (inte bara vårt egenkomponerade) vid API-fel / daglig gräns har nåtts
 - [ ] Loadingbar istället för "Loading text"
 - [ ] Sista styling och säkerställ responsivitet (mobile first)
@@ -25,7 +25,7 @@
 ### Sidebar
 - [ ] inställningar
    - [ ] sparade sökfilter - (work in progress)
-- [ ] Timer 
+- [ ] ~~Timer~~ 
 
 ---
 
