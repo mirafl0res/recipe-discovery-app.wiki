@@ -21,11 +21,10 @@
 
 ### Diverse
 - [x] Skapa egna hooks (räknas Zustand store?)
-- [ ] Visa felmeddelande från Spoonacular (inte bara vårt egenkomponerade) vid API-fel / daglig gräns har nåtts
+- [x] Visa felmeddelande från Spoonacular (inte bara vårt egenkomponerade) vid API-fel / daglig gräns har nåtts
 - [ ] Loadingbar istället för "Loading text"
 - [ ] Sista styling och säkerställ responsivitet (mobile first)
 - [ ] Tydlig mapp och komponentstruktur
-- [ ] Är IconInfo en hook?
 
 ---
 
