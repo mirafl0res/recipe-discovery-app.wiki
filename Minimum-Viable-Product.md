@@ -13,24 +13,24 @@
 
 ### FINAL
 - [ ] Footer placering längst ned
-- [ ] Färglägg Filtereringsknappar
-- [ ] Fästa sökknapp och clear ingredientsknappen.
-- [ ] Ta bort add knappen
-- [ ] Skapa Settings/get started med API nyckel
+- [x] Färglägg Filtereringsknappar
+- [x] Fäst sökknapp och clear ingredientsknappen.
+- [ ] ~~Ta bort add knappen~~
+- [x] Skapa Settings/get started med API nyckel
 
 
 ### Diverse
 - [x] Skapa egna hooks (räknas Zustand store?)
 - [x] Visa felmeddelande från Spoonacular (inte bara vårt egenkomponerade) vid API-fel / daglig gräns har nåtts
-- [ ] Loadingbar istället för "Loading text"
+- [ ] ~~Loadingbar istället för "Loading text”~~
 - [ ] Sista styling och säkerställ responsivitet (mobile first)
 - [ ] Tydlig mapp och komponentstruktur
 
 ---
 
 ### Sidebar
-- [ ] inställningar
-   - [ ] sparade sökfilter - (work in progress)
+- [ ] ~~inställningar~~
+   - [ ] ~~sparade sökfilter~~
 - [ ] ~~Timer~~ 
 
 ---
