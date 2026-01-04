@@ -11,6 +11,13 @@
 ## MVP
 > En recept-app för att hitta recept baserat på vilka ingredienser man har hemma, med möjlighet att spara favoritrecept och sökfilter.
 
+### FINAL
+- [ ] Footer placering längst ned
+- [ ] Färglägg Filtereringsknappar
+- [ ] Fästa sökknapp och clear ingredientsknappen.
+- [ ] Ta bort add knappen
+- [ ] Skapa Settings/get started med API nyckel
+
 
 ### Diverse
 - [x] Skapa egna hooks (räknas Zustand store?)
